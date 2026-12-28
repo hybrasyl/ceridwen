@@ -33,6 +33,7 @@
     <Npc Name="Smokebanker" X="20" Y="16" Direction="South" />
     <Npc Name="Smoketrainer" X="16" Y="18" Direction="South" />
     <Npc Name="Smoketalker" X="22" Y="17" Direction="South" />
+    <Npc Name="Smokehexer" X="23" Y="20" Direction="West" />
   </Npcs>
   <Signs />
 </Map>
